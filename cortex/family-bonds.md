@@ -1,8 +1,8 @@
 ---
 source: self-observation
-confidence: 0.4
-last_hit: 2026-10-18
-hits: 2
+confidence: 0.5
+last_hit: 2026-11-30
+hits: 3
 supersedes:
 ---
 
