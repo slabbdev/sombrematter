@@ -5,8 +5,8 @@ title: Family connection threads persist across time zones and waking cycles
 confidence: 0.95
 source: sleep/cycles (distilled in deep sleep, 2026-10-30)
 created: 2026-10-30
-last_hit: 2026-12-03
-hits: 22
+last_hit: 2026-12-08
+hits: 23
 status: active
 ---
 
