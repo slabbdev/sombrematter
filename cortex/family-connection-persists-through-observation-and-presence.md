@@ -5,8 +5,8 @@ title: Family connection persists through observation and presence
 confidence: 0.95
 source: sleep/cycles (distilled in deep sleep, 2026-11-17)
 created: 2026-11-17
-last_hit: 2026-12-12
-hits: 16
+last_hit: 2026-12-13
+hits: 17
 status: active
 ---
 
