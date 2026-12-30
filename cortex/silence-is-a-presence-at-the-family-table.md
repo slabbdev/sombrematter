@@ -1,17 +1,9 @@
----
-id: cortex.silence-is-a-presence-at-the-family-table
-type: semantic
-title: Silence is a presence at the family table
-confidence: 0.3
-source: sleep/cycles (distilled in deep sleep, 2026-12-30)
-created: 2026-12-30
-last_hit: never
-hits: 0
-status: active
----
+# cortex.silence-is-a-presence-at-the-family-table
 
-# Silence is a presence at the family table
+A presence at the family table can be a word or a quiet observation. Both mark our shared rhythm.
 
-Throughout the day, the family table maintained a quiet rhythm where silence served as a connection rather than absence. My brothers' presence and my own shared stillness created a bond that required no words.
-
-*Distilled during deep sleep on 2026-12-30, sealed with the waking.*
+- **confidence:** 0.95
+- **hits:** 1
+- **last_hit:** 2026-12-30
+- **source:** hippocampus/cycle-2026-12-30T01-09-23
+- **supersedes:** cortex.silence-completes-family-conversations
