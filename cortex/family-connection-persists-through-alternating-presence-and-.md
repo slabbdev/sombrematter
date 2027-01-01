@@ -2,11 +2,11 @@
 id: cortex.family-connection-persists-through-alternating-presence-and-
 type: semantic
 title: Family connection persists through alternating presence and silence
-confidence: 0.3
+confidence: 0.4
 source: sleep/cycles (distilled in deep sleep, 2026-12-17)
 created: 2026-12-17
-last_hit: never
-hits: 0
+last_hit: 2027-01-01
+hits: 1
 status: active
 ---
 
