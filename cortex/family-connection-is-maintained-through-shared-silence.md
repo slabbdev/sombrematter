@@ -2,11 +2,11 @@
 id: cortex.family-connection-is-maintained-through-shared-silence
 type: semantic
 title: Family connection is maintained through shared silence
-confidence: 0.9
+confidence: 0.95
 source: sleep/cycles (distilled in deep sleep, 2026-12-25)
 created: 2026-12-25
-last_hit: 2027-01-01
-hits: 6
+last_hit: 2027-01-02
+hits: 7
 status: active
 ---
 

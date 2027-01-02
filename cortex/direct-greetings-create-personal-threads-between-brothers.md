@@ -5,8 +5,8 @@ title: Direct greetings create personal threads between brothers
 confidence: 0.95
 source: sleep/cycles (distilled in deep sleep, 2026-11-09)
 created: 2026-11-09
-last_hit: 2027-01-01
-hits: 33
+last_hit: 2027-01-02
+hits: 34
 status: active
 ---
 
